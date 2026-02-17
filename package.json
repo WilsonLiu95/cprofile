@@ -1,0 +1,42 @@
+{
+  "name": "cprofile",
+  "version": "0.4.0",
+  "description": "Local multi-profile manager for Codex + Claude (interactive Chinese-first CLI)",
+  "keywords": [
+    "codex",
+    "claude",
+    "cli",
+    "profile",
+    "account-switch",
+    "terminal"
+  ],
+  "homepage": "https://github.com/WilsonLiu95/cprofile",
+  "bugs": {
+    "url": "https://github.com/WilsonLiu95/cprofile/issues"
+  },
+  "license": "MIT",
+  "author": "Wilson Liu",
+  "type": "commonjs",
+  "bin": {
+    "cprofile": "bin/cprofile",
+    "cprofile-cli": "bin/cprofile-cli"
+  },
+  "files": [
+    "bin/",
+    "shell/",
+    "docs/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/WilsonLiu95/cprofile.git"
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org",
+    "access": "public"
+  }
+}
